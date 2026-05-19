@@ -1,0 +1,2 @@
+GANHO,9907d5a2-8b43-4c01-aaef-aa6aaade2b1d,teste,1200,00,2026-05-18,salario
+GASTO,e72e9f97-82bb-47be-99ec-b4f4b1388bee,2000,2000,00,2026-05-18,teste
